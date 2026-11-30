@@ -1,9 +1,9 @@
 module mqtt-influxdb
 
-go 1.24.0
+go 1.26.0
 
 require (
-	github.com/eclipse/paho.golang v0.23.0
+	github.com/eclipse/paho.golang v0.24.0
 	github.com/influxdata/influxdb-client-go/v2 v2.14.0
 )
 
@@ -13,5 +13,5 @@ require (
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/influxdata/line-protocol v0.0.0-20210922203350-b1ad95c89adf // indirect
 	github.com/oapi-codegen/runtime v1.1.1 // indirect
-	golang.org/x/net v0.43.0 // indirect
+	golang.org/x/net v0.58.0 // indirect
 )
